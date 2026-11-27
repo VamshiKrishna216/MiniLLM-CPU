@@ -1,0 +1,12 @@
+{
+  "threads": 2,
+  "prompt": "Alice said",
+  "generated_characters_per_request": 192,
+  "requests": 3,
+  "warmup_characters": 32,
+  "median_http_characters_per_second": 167.67778408182855,
+  "median_time_to_first_character_ms": 25.585099996533245,
+  "working_set_idle_mib": 205.2890625,
+  "working_set_after_requests_mib": 217.5390625,
+  "peak_working_set_mib": 217.5390625
+}

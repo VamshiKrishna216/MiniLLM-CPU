@@ -1,0 +1,14 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "torch": "2.9.0+cpu",
+  "threads": 4,
+  "parameters": 953728,
+  "batch_size": 8,
+  "context": 128,
+  "warmup_steps": 5,
+  "measured_steps": 30,
+  "seconds": 3.4113733999984106,
+  "steps_per_second": 8.794112072285602,
+  "tokens_per_second": 9005.170762020456
+}
